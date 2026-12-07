@@ -1,0 +1,4 @@
+interface:
+  display_name: "AV2 · Apresentação no terminal"
+  short_description: "Organiza a demonstração da AV2 no terminal"
+  default_prompt: "Use $av2-apresentacao para revisar como mostro os testes da AV2 no terminal e no registro."
